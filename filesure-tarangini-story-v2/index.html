@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarangini Packaging Private Limited — Company Story | FileSure</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">FS</span>
+        <span class="brand-name">FileSure</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-sub">Company Story</span>
+      </div>
+      <button id="toggleDrawer" class="btn btn-outline btn-sm" type="button">Test / Load JSON</button>
+    </div>
+  </header>
+
+  <section id="dataDrawer" class="drawer hidden" aria-label="Custom JSON loader">
+    <div class="container drawer-inner">
+      <div class="drawer-head">
+        <div>
+          <h2>Test Any Filings JSON</h2>
+          <p class="muted">Upload a file, paste JSON, or test empty, malformed, and 50-year stress states.</p>
+        </div>
+        <button id="closeDrawer" class="btn btn-ghost btn-sm" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="presets">
+        <button class="btn btn-sm btn-sec" data-preset="sample" type="button">Tarangini Sample</button>
+        <button class="btn btn-sm btn-sec" data-preset="empty" type="button">Empty State</button>
+        <button class="btn btn-sm btn-sec" data-preset="invalid" type="button">Invalid JSON</button>
+        <button class="btn btn-sm btn-sec" data-preset="long" type="button">50-Year Stress Test</button>
+        <label class="btn btn-sm btn-outline file-lbl">Upload .json <input id="fileInput" type="file" accept=".json,application/json" hidden /></label>
+      </div>
+      <textarea id="jsonInput" rows="6" spellcheck="false"></textarea>
+      <div class="drawer-foot">
+        <button id="applyJson" class="btn btn-primary btn-sm" type="button">Render Story</button>
+        <span id="drawerStatus" class="muted"></span>
+      </div>
+    </div>
+  </section>
+
+  <main id="app" class="container main"></main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>FileSure Take-Home Project · Sample figures are fictional.</span>
+      <span class="muted">Modular static app · Zero dependencies</span>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
